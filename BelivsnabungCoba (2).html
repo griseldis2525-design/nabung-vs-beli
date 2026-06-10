@@ -1,0 +1,1248 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="80" fill="#22C55E" fill-opacity="0.1" />
+  <path d="M60 120 L100 80 L140 120" stroke="#22C55E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="100" cy="60" r="15" fill="#3B82F6" />
+  <rect x="70" y="135" width="60" height="8" rx="4" fill="#22C55E" />
+</svg>
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beli vs Nabung?</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "surface-container-low": "#edf6ea",
+                            "on-secondary-container": "#fefcff",
+                            "on-tertiary-fixed": "#410001",
+                            "tertiary-fixed": "#ffdad5",
+                            "surface-container-high": "#e2ebde",
+                            "on-background": "#161d16",
+                            "on-surface-variant": "#3d4a3d",
+                            "surface-bright": "#f3fcef",
+                            "primary-fixed-dim": "#4ae176",
+                            "surface-container-lowest": "#ffffff",
+                            "inverse-surface": "#2a322a",
+                            "background": "#f3fcef",
+                            "secondary-fixed-dim": "#adc6ff",
+                            "secondary": "#0058be",
+                            "on-error": "#ffffff",
+                            "primary": "#006e2f",
+                            "surface-tint": "#006e2f",
+                            "on-surface": "#161d16",
+                            "on-tertiary-container": "#76231b",
+                            "inverse-primary": "#4ae176",
+                            "surface-container-highest": "#dce5d9",
+                            "on-primary": "#ffffff",
+                            "outline-variant": "#bccbb9",
+                            "secondary-container": "#2170e4",
+                            "primary-container": "#22c55e",
+                            "outline": "#6d7b6c",
+                            "secondary-fixed": "#d8e2ff",
+                            "error": "#ba1a1a",
+                            "on-primary-fixed-variant": "#005321",
+                            "on-primary-container": "#004b1e",
+                            "surface-dim": "#d4ddd0",
+                            "surface": "#f3fcef",
+                            "error-container": "#ffdad6",
+                            "on-secondary-fixed-variant": "#004395",
+                            "surface-variant": "#dce5d9",
+                            "on-tertiary": "#ffffff",
+                            "inverse-on-surface": "#ebf3e7",
+                            "on-error-container": "#93000a",
+                            "primary-fixed": "#6bff8f",
+                            "on-secondary-fixed": "#001a42",
+                            "on-primary-fixed": "#002109",
+                            "on-tertiary-fixed-variant": "#7f2a21",
+                            "surface-container": "#e8f0e4",
+                            "on-secondary": "#ffffff",
+                            "tertiary-container": "#ff8b7c",
+                            "tertiary": "#9e4036",
+                            "tertiary-fixed-dim": "#ffb4a9"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "lg": "24px",
+                            "card-gap": "16px",
+                            "sm": "12px",
+                            "md": "16px",
+                            "xs": "8px",
+                            "xl": "32px",
+                            "base": "4px",
+                            "container-margin": "20px"
+                    },
+                    "fontFamily": {
+                            "body-md": ["Inter"],
+                            "body-sm": ["Inter"],
+                            "display-lg": ["Plus Jakarta Sans"],
+                            "headline-sm": ["Plus Jakarta Sans"],
+                            "body-lg": ["Inter"],
+                            "label-bold": ["Inter"],
+                            "display-sm": ["Plus Jakarta Sans"],
+                            "label-md": ["Inter"],
+                            "headline-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                            "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                            "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                            "display-lg": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                            "headline-sm": ["20px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                            "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                            "label-bold": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                            "display-sm": ["30px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                            "label-md": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+                            "headline-lg": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }]
+                    }
+            },
+        }
+    }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col items-center justify-center">
+<!-- Top Navigation (Simplified for Landing Page) -->
+<header class="w-full top-0 sticky bg-surface shadow-sm z-50">
+<div class="flex items-center justify-between px-container-margin h-16 w-full max-w-[1100px] mx-auto">
+<div class="flex items-center gap-2">
+<img alt="Beli vs Nabung Logo" class="h-8 w-8 rounded-DEFAULT object-cover" src="data:image/png;base64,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"/>
+<span class="font-display-sm text-display-sm font-bold text-primary">Beli vs Nabung?</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-[1100px] mx-auto px-container-margin flex flex-col md:flex-row items-center justify-center py-xl gap-xl">
+<!-- Hero Text & CTA -->
+<div class="w-full md:w-1/2 flex flex-col items-start gap-md text-center md:text-left">
+<h1 class="font-display-lg text-display-lg text-on-surface">
+                Beli Sekarang atau <span class="text-primary">Nabung Dulu?</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mx-auto md:mx-0">
+                Temukan keseimbangan antara keinginan hari ini dan keamanan masa depan. Hitung dengan bijak sebelum kamu memutuskan.
+            </p>
+<div class="flex flex-col sm:flex-row w-full gap-sm mt-lg justify-center md:justify-start">
+<button class="bg-primary hover:opacity-80 transition-opacity active:scale-95 text-on-primary font-label-bold text-label-bold py-3 px-6 rounded-lg w-full sm:w-auto shadow-sm">
+                    Daftar Sekarang
+                </button>
+<button class="border-2 border-primary text-primary hover:bg-surface-container-high transition-colors active:scale-95 font-label-bold text-label-bold py-3 px-6 rounded-lg w-full sm:w-auto shadow-sm">
+                    Login
+                </button>
+</div>
+</div>
+<!-- Hero Visual -->
+<div class="w-full md:w-1/2 flex justify-center mt-xl md:mt-0 relative">
+<div class="absolute inset-0 bg-primary-container opacity-10 rounded-full blur-3xl transform scale-150 z-0"></div>
+<img alt="Financial Planning Concept" class="w-full max-w-md rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-outline-variant relative z-10 object-cover aspect-square" data-alt="A modern, abstract digital illustration showing a balance scale weighing a shopping bag against a growing stack of gold coins and a plant sprout. The aesthetic is clean, 'Soft-UI' inspired with generous whitespace. The color palette features a crisp white background (#F8FAFC) with vibrant accents of primary green (#006e2f) and secondary blue (#0058be). Lighting is soft and bright, conveying clarity, empowerment, and transparent financial decision-making for a Gen Z audience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeFQGBVMnmw6SCYYRLDRoYW5gB--DfqDwFMk--q4pgRgIBZ58J7hCAlXib9zjbHq7PRcDS5uoteU46LYGoALpQq9KNuQXmRq-9ri-7k1fPBzQcc5NY8n9FpusZFAPuoraKMomqFjz5z81CmEAmt7AKNG40MFQDi0gAmvm8l6MVdBIOvj_2oaX53TQ4h4MAaMGq-nwbFjOKAiKCEqqd3OC4ZHdvJc0Pw81sTuGjLO4ZXJR2s5TVW_bPDiPe0FR7HTGQzSjvQFjDq4Y"/>
+</div>
+</main>
+</body></html>
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beli vs Nabung? - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#edf6ea",
+                        "on-secondary-container": "#fefcff",
+                        "on-tertiary-fixed": "#410001",
+                        "tertiary-fixed": "#ffdad5",
+                        "surface-container-high": "#e2ebde",
+                        "on-background": "#161d16",
+                        "on-surface-variant": "#3d4a3d",
+                        "surface-bright": "#f3fcef",
+                        "primary-fixed-dim": "#4ae176",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2a322a",
+                        "background": "#f3fcef",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "secondary": "#0058be",
+                        "on-error": "#ffffff",
+                        "primary": "#006e2f",
+                        "surface-tint": "#006e2f",
+                        "on-surface": "#161d16",
+                        "on-tertiary-container": "#76231b",
+                        "inverse-primary": "#4ae176",
+                        "surface-container-highest": "#dce5d9",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#bccbb9",
+                        "secondary-container": "#2170e4",
+                        "primary-container": "#22c55e",
+                        "outline": "#6d7b6c",
+                        "secondary-fixed": "#d8e2ff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#005321",
+                        "on-primary-container": "#004b1e",
+                        "surface-dim": "#d4ddd0",
+                        "surface": "#f3fcef",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#004395",
+                        "surface-variant": "#dce5d9",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#ebf3e7",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#6bff8f",
+                        "on-secondary-fixed": "#001a42",
+                        "on-primary-fixed": "#002109",
+                        "on-tertiary-fixed-variant": "#7f2a21",
+                        "surface-container": "#e8f0e4",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#ff8b7c",
+                        "tertiary": "#9e4036",
+                        "tertiary-fixed-dim": "#ffb4a9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "card-gap": "16px",
+                        "sm": "12px",
+                        "md": "16px",
+                        "xs": "8px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "container-margin": "20px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "label-bold": ["Inter"],
+                        "display-sm": ["Plus Jakarta Sans"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-sm": ["30px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "headline-lg": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col items-center justify-center p-container-margin selection:bg-primary-container selection:text-on-primary-container">
+<!-- Decorative Background Elements -->
+<div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-primary-fixed opacity-20 blur-3xl mix-blend-multiply"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] rounded-full bg-secondary-fixed opacity-30 blur-3xl mix-blend-multiply"></div>
+</div>
+<!-- Header Section -->
+<div class="text-center mb-xl w-full max-w-md">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-xl bg-primary-container text-on-primary-container mb-md shadow-sm">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<h1 class="font-display-sm text-display-sm text-primary mb-xs">Beli vs Nabung?</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Kelola impulsifmu, amankan masa depanmu.</p>
+</div>
+<!-- Login Card Surface Level 1 -->
+<div class="w-full max-w-md bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-outline-variant p-lg flex flex-col gap-lg">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Selamat Datang</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-base">Silakan masuk untuk melanjutkan simulasi.</p>
+</div>
+<form class="flex flex-col gap-md" onsubmit="event.preventDefault();">
+<!-- Email Input Group -->
+<div class="flex flex-col gap-base">
+<label class="font-label-md text-label-md text-on-surface-variant" for="email">Email</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-outline group-focus-within:text-secondary transition-colors">mail</span>
+<input class="w-full h-[48px] pl-[44px] pr-md rounded-lg border border-outline-variant bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all placeholder:text-outline/60" id="email" placeholder="nama@email.com" required="" type="email"/>
+</div>
+</div>
+<!-- Password Input Group -->
+<div class="flex flex-col gap-base">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface-variant" for="password">Password</label>
+<a class="font-label-md text-label-md text-secondary hover:underline underline-offset-2" href="#">Lupa Password?</a>
+</div>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-outline group-focus-within:text-secondary transition-colors">lock</span>
+<input class="w-full h-[48px] pl-[44px] pr-[44px] rounded-lg border border-outline-variant bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all placeholder:text-outline/60" id="password" placeholder="••••••••" required="" type="password"/>
+<button class="absolute right-md top-1/2 -translate-y-1/2 text-outline hover:text-on-surface transition-colors focus:outline-none" onclick="togglePasswordVisibility()" type="button">
+<span class="material-symbols-outlined" id="visibility-icon">visibility_off</span>
+</button>
+</div>
+</div>
+<!-- Primary Action Button -->
+<button class="h-[48px] w-full bg-primary text-on-primary rounded-lg font-label-bold text-label-bold mt-sm hover:bg-on-primary-fixed-variant hover:shadow-md transition-all active:scale-[0.98] flex items-center justify-center gap-sm" type="submit">
+                Masuk
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="flex items-center gap-md py-xs">
+<div class="flex-1 h-px bg-outline-variant/60"></div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">atau</span>
+<div class="flex-1 h-px bg-outline-variant/60"></div>
+</div>
+<!-- Social Login Action -->
+<button class="h-[48px] w-full bg-surface-container-lowest border border-outline-variant text-on-surface rounded-lg font-label-bold text-label-bold hover:bg-surface-container-low transition-colors active:scale-[0.98] flex items-center justify-center gap-sm shadow-sm group" type="button">
+<svg class="group-hover:scale-110 transition-transform" fill="none" height="20" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+            Google Login
+        </button>
+</div>
+<!-- Footer Links -->
+<div class="mt-lg text-center font-body-sm text-body-sm text-on-surface-variant">
+        Belum punya akun? <a class="text-primary font-label-bold hover:text-on-primary-fixed-variant hover:underline underline-offset-2 transition-colors" href="#">Daftar sekarang</a>
+</div>
+<script>
+        function togglePasswordVisibility() {
+            const passwordInput = document.getElementById('password');
+            const visibilityIcon = document.getElementById('visibility-icon');
+            
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                visibilityIcon.textContent = 'visibility';
+            } else {
+                passwordInput.type = 'password';
+                visibilityIcon.textContent = 'visibility_off';
+            }
+        }
+    </script>
+</body></html>
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beli vs Nabung? - Register</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#edf6ea",
+                    "on-secondary-container": "#fefcff",
+                    "on-tertiary-fixed": "#410001",
+                    "tertiary-fixed": "#ffdad5",
+                    "surface-container-high": "#e2ebde",
+                    "on-background": "#161d16",
+                    "on-surface-variant": "#3d4a3d",
+                    "surface-bright": "#f3fcef",
+                    "primary-fixed-dim": "#4ae176",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2a322a",
+                    "background": "#f3fcef",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "secondary": "#0058be",
+                    "on-error": "#ffffff",
+                    "primary": "#006e2f",
+                    "surface-tint": "#006e2f",
+                    "on-surface": "#161d16",
+                    "on-tertiary-container": "#76231b",
+                    "inverse-primary": "#4ae176",
+                    "surface-container-highest": "#dce5d9",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#bccbb9",
+                    "secondary-container": "#2170e4",
+                    "primary-container": "#22c55e",
+                    "outline": "#6d7b6c",
+                    "secondary-fixed": "#d8e2ff",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#005321",
+                    "on-primary-container": "#004b1e",
+                    "surface-dim": "#d4ddd0",
+                    "surface": "#f3fcef",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#004395",
+                    "surface-variant": "#dce5d9",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#ebf3e7",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#6bff8f",
+                    "on-secondary-fixed": "#001a42",
+                    "on-primary-fixed": "#002109",
+                    "on-tertiary-fixed-variant": "#7f2a21",
+                    "surface-container": "#e8f0e4",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#ff8b7c",
+                    "tertiary": "#9e4036",
+                    "tertiary-fixed-dim": "#ffb4a9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "card-gap": "16px",
+                    "sm": "12px",
+                    "md": "16px",
+                    "xs": "8px",
+                    "xl": "32px",
+                    "base": "4px",
+                    "container-margin": "20px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "headline-sm": ["Plus Jakarta Sans"],
+                    "body-lg": ["Inter"],
+                    "label-bold": ["Inter"],
+                    "display-sm": ["Plus Jakarta Sans"],
+                    "label-md": ["Inter"],
+                    "headline-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["20px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-bold": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-sm": ["30px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["12px", {"lineHeight": "1", "fontWeight": "500"}],
+                    "headline-lg": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface antialiased min-h-screen flex flex-col font-body-md text-body-md">
+<!-- TopAppBar (From JSON, acting as contextual back nav for this transactional flow) -->
+<header class="w-full top-0 sticky bg-surface shadow-sm flex items-center justify-between px-container-margin h-16 z-50">
+<button aria-label="Go back" class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform flex items-center justify-center p-2 -ml-2 rounded-full">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-lg text-headline-lg font-bold text-primary">
+            Beli vs Nabung?
+        </h1>
+<div aria-hidden="true" class="text-primary p-2 -mr-2 rounded-full opacity-0 pointer-events-none">
+<!-- Trailing icon hidden logically for registration flow, maintaining structure -->
+<span class="material-symbols-outlined">account_circle</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-[1100px] mx-auto px-container-margin py-xl md:py-[64px] flex flex-col md:items-center">
+<div class="w-full max-w-md mx-auto flex flex-col gap-xl">
+<!-- Header Section -->
+<div class="flex flex-col gap-base text-center md:text-left">
+<h2 class="font-display-sm text-display-sm text-on-surface">Buat Akun Baru</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Mulai atur prioritas finansialmu antara keinginan hari ini dan keamanan masa depan.
+                </p>
+</div>
+<!-- Registration Form -->
+<form class="flex flex-col gap-lg bg-surface-container-lowest md:bg-surface md:p-lg md:rounded-xl md:shadow-[0px_4px_20px_rgba(0,0,0,0.05)] md:border md:border-outline-variant">
+<div class="flex flex-col gap-sm">
+<!-- Field: Nama Lengkap -->
+<div class="flex flex-col gap-base">
+<label class="font-label-bold text-label-bold text-on-surface" for="fullName">Nama Lengkap</label>
+<input class="h-[48px] px-md rounded-lg border border-outline-variant bg-surface-container-lowest focus:border-secondary focus:ring-4 focus:ring-secondary/20 transition-all font-body-md text-body-md text-on-surface outline-none w-full placeholder:text-outline" id="fullName" name="fullName" placeholder="Masukkan nama lengkap" type="text"/>
+</div>
+<!-- Field: Email -->
+<div class="flex flex-col gap-base">
+<label class="font-label-bold text-label-bold text-on-surface" for="email">Email</label>
+<input class="h-[48px] px-md rounded-lg border border-outline-variant bg-surface-container-lowest focus:border-secondary focus:ring-4 focus:ring-secondary/20 transition-all font-body-md text-body-md text-on-surface outline-none w-full placeholder:text-outline" id="email" name="email" placeholder="contoh@email.com" type="email"/>
+</div>
+<!-- Field: Password -->
+<div class="flex flex-col gap-base relative">
+<label class="font-label-bold text-label-bold text-on-surface" for="password">Password</label>
+<input class="h-[48px] pl-md pr-12 rounded-lg border border-outline-variant bg-surface-container-lowest focus:border-secondary focus:ring-4 focus:ring-secondary/20 transition-all font-body-md text-body-md text-on-surface outline-none w-full placeholder:text-outline" id="password" name="password" placeholder="Minimal 8 karakter" type="password"/>
+<button class="absolute right-md top-[34px] text-outline-variant hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility_off</span>
+</button>
+</div>
+<!-- Field: Konfirmasi Password -->
+<div class="flex flex-col gap-base relative">
+<label class="font-label-bold text-label-bold text-on-surface" for="confirmPassword">Konfirmasi Password</label>
+<input class="h-[48px] pl-md pr-12 rounded-lg border border-outline-variant bg-surface-container-lowest focus:border-secondary focus:ring-4 focus:ring-secondary/20 transition-all font-body-md text-body-md text-on-surface outline-none w-full placeholder:text-outline" id="confirmPassword" name="confirmPassword" placeholder="Ulangi password" type="password"/>
+<button class="absolute right-md top-[34px] text-outline-variant hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility_off</span>
+</button>
+</div>
+</div>
+<!-- Action & Footer Area -->
+<div class="flex flex-col gap-md mt-sm">
+<button class="w-full h-[48px] rounded-full bg-primary text-on-primary font-label-bold text-label-bold flex items-center justify-center hover:bg-primary/90 active:scale-95 transition-all shadow-md" type="submit">
+                        Daftar
+                    </button>
+<div class="text-center">
+<span class="font-body-md text-body-md text-on-surface-variant">Sudah punya akun? </span>
+<a class="font-label-bold text-label-bold text-secondary hover:text-secondary-container transition-colors" href="#">
+                            Masuk
+                        </a>
+</div>
+</div>
+</form>
+</div>
+</main>
+</body></html>
+<!DOCTYPE html><html lang="id" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Beli vs Nabung? - Dashboard</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#edf6ea",
+                        "on-secondary-container": "#fefcff",
+                        "on-tertiary-fixed": "#410001",
+                        "tertiary-fixed": "#ffdad5",
+                        "surface-container-high": "#e2ebde",
+                        "on-background": "#161d16",
+                        "on-surface-variant": "#3d4a3d",
+                        "surface-bright": "#f3fcef",
+                        "primary-fixed-dim": "#4ae176",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2a322a",
+                        "background": "#f3fcef",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "secondary": "#0058be",
+                        "on-error": "#ffffff",
+                        "primary": "#006e2f",
+                        "surface-tint": "#006e2f",
+                        "on-surface": "#161d16",
+                        "on-tertiary-container": "#76231b",
+                        "inverse-primary": "#4ae176",
+                        "surface-container-highest": "#dce5d9",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#bccbb9",
+                        "secondary-container": "#2170e4",
+                        "primary-container": "#22c55e",
+                        "outline": "#6d7b6c",
+                        "secondary-fixed": "#d8e2ff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#005321",
+                        "on-primary-container": "#004b1e",
+                        "surface-dim": "#d4ddd0",
+                        "surface": "#f3fcef",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#004395",
+                        "surface-variant": "#dce5d9",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#ebf3e7",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#6bff8f",
+                        "on-secondary-fixed": "#001a42",
+                        "on-primary-fixed": "#002109",
+                        "on-tertiary-fixed-variant": "#7f2a21",
+                        "surface-container": "#e8f0e4",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#ff8b7c",
+                        "tertiary": "#9e4036",
+                        "tertiary-fixed-dim": "#ffb4a9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "card-gap": "16px",
+                        "sm": "12px",
+                        "md": "16px",
+                        "xs": "8px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "container-margin": "20px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "label-bold": ["Inter"],
+                        "display-sm": ["Plus Jakarta Sans"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-sm": ["30px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "headline-lg": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen antialiased flex flex-col md:items-center">
+<div class="w-full md:max-w-[480px] bg-background min-h-screen relative shadow-2xl pb-24">
+<header class="w-full top-0 sticky bg-surface shadow-sm flex items-center justify-between px-container-margin h-16 z-40">
+<button class="text-primary hover:opacity-80 active:scale-95 transition-all">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-display-sm text-display-sm font-bold text-primary">Beli vs Nabung?</h1>
+<button class="text-primary hover:opacity-80 active:scale-95 transition-all">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</header>
+<main class="px-container-margin pt-lg flex flex-col gap-lg">
+<section class="mt-xs">
+<h2 class="font-display-lg text-display-lg text-on-background tracking-tight">Halo! 👋</h2>
+<p class="font-body-md text-body-md text-outline mt-base">Siap mengambil keputusan finansial hari ini?</p>
+</section>
+<section class="bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -mr-16 -mt-16 blur-xl"></div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-md relative z-10">Ringkasan Keuangan</h3>
+<div class="grid grid-cols-2 gap-sm relative z-10">
+<div class="bg-surface-container-low p-sm rounded-lg border border-surface-variant flex flex-col justify-between">
+<div class="flex items-center gap-xs mb-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">savings</span>
+<span class="font-label-md text-label-md text-outline">Total Nabung</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary">Rp 0</span>
+</div>
+<div class="bg-error-container/20 p-sm rounded-lg border border-error-container/30 flex flex-col justify-between">
+<div class="flex items-center gap-xs mb-sm">
+<span class="material-symbols-outlined text-error text-[20px]">shopping_cart</span>
+<span class="font-label-md text-label-md text-on-error-container">Total Beli</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-error">Rp 0</span>
+</div>
+</div>
+</section>
+<button class="w-full bg-primary text-on-primary rounded-xl p-md flex items-center justify-between shadow-[0px_4px_20px_rgba(0,0,0,0.05)] active:scale-[0.98] transition-transform group">
+<div class="flex items-center gap-md">
+<div class="bg-surface-container-lowest/20 p-sm rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">calculate</span>
+</div>
+<div class="text-left">
+<span class="font-headline-sm text-headline-sm block mb-base">Mulai Kalkulasi Baru</span>
+<span class="font-body-sm text-body-sm text-surface-container-low block">Bandingkan keinginan vs kebutuhanmu</span>
+</div>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+</button>
+<section>
+<div class="flex justify-between items-end mb-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Riwayat Perhitungan</h3>
+<button class="font-label-bold text-label-bold text-primary hover:opacity-80 transition-opacity">Lihat Semua</button>
+</div>
+<div class="flex flex-col gap-sm">
+
+
+
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 w-full md:max-w-[480px] z-50 rounded-t-xl bg-surface-container-lowest shadow-[0px_-4px_20px_rgba(0,0,0,0.05)] flex justify-around items-center px-4 py-2 pb-safe">
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined">calculate</span>
+<span class="font-label-md text-label-md mt-1">Calculator</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined">history</span>
+<span class="font-label-md text-label-md mt-1">History</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</button>
+</nav>
+</div>
+
+
+
+
+</body></html>
+<!DOCTYPE html><html lang="id" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Beli vs Nabung? - Dashboard</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#edf6ea",
+                        "on-secondary-container": "#fefcff",
+                        "on-tertiary-fixed": "#410001",
+                        "tertiary-fixed": "#ffdad5",
+                        "surface-container-high": "#e2ebde",
+                        "on-background": "#161d16",
+                        "on-surface-variant": "#3d4a3d",
+                        "surface-bright": "#f3fcef",
+                        "primary-fixed-dim": "#4ae176",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2a322a",
+                        "background": "#f3fcef",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "secondary": "#0058be",
+                        "on-error": "#ffffff",
+                        "primary": "#006e2f",
+                        "surface-tint": "#006e2f",
+                        "on-surface": "#161d16",
+                        "on-tertiary-container": "#76231b",
+                        "inverse-primary": "#4ae176",
+                        "surface-container-highest": "#dce5d9",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#bccbb9",
+                        "secondary-container": "#2170e4",
+                        "primary-container": "#22c55e",
+                        "outline": "#6d7b6c",
+                        "secondary-fixed": "#d8e2ff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#005321",
+                        "on-primary-container": "#004b1e",
+                        "surface-dim": "#d4ddd0",
+                        "surface": "#f3fcef",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#004395",
+                        "surface-variant": "#dce5d9",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#ebf3e7",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#6bff8f",
+                        "on-secondary-fixed": "#001a42",
+                        "on-primary-fixed": "#002109",
+                        "on-tertiary-fixed-variant": "#7f2a21",
+                        "surface-container": "#e8f0e4",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#ff8b7c",
+                        "tertiary": "#9e4036",
+                        "tertiary-fixed-dim": "#ffb4a9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "card-gap": "16px",
+                        "sm": "12px",
+                        "md": "16px",
+                        "xs": "8px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "container-margin": "20px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "label-bold": ["Inter"],
+                        "display-sm": ["Plus Jakarta Sans"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-sm": ["30px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "headline-lg": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen antialiased flex flex-col md:items-center">
+<div class="w-full md:max-w-[480px] bg-background min-h-screen relative shadow-2xl pb-24">
+<header class="w-full top-0 sticky bg-surface shadow-sm flex items-center justify-between px-container-margin h-16 z-40">
+<button class="text-primary hover:opacity-80 active:scale-95 transition-all">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-display-sm text-display-sm font-bold text-primary">Beli vs Nabung?</h1>
+<button class="text-primary hover:opacity-80 active:scale-95 transition-all">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</header>
+<main class="px-container-margin pt-lg flex flex-col gap-lg">
+<section class="mt-xs">
+<h2 class="font-display-lg text-display-lg text-on-background tracking-tight">Halo! 👋</h2>
+<p class="font-body-md text-body-md text-outline mt-base">Siap mengambil keputusan finansial hari ini?</p>
+</section>
+<section class="bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -mr-16 -mt-16 blur-xl"></div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-md relative z-10">Ringkasan Keuangan</h3>
+<div class="grid grid-cols-2 gap-sm relative z-10">
+<div class="bg-surface-container-low p-sm rounded-lg border border-surface-variant flex flex-col justify-between">
+<div class="flex items-center gap-xs mb-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">savings</span>
+<span class="font-label-md text-label-md text-outline">Total Nabung</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary">Rp 0</span>
+</div>
+<div class="bg-error-container/20 p-sm rounded-lg border border-error-container/30 flex flex-col justify-between">
+<div class="flex items-center gap-xs mb-sm">
+<span class="material-symbols-outlined text-error text-[20px]">shopping_cart</span>
+<span class="font-label-md text-label-md text-on-error-container">Total Beli</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-error">Rp 0</span>
+</div>
+</div>
+</section>
+<button class="w-full bg-primary text-on-primary rounded-xl p-md flex items-center justify-between shadow-[0px_4px_20px_rgba(0,0,0,0.05)] active:scale-[0.98] transition-transform group">
+<div class="flex items-center gap-md">
+<div class="bg-surface-container-lowest/20 p-sm rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">calculate</span>
+</div>
+<div class="text-left">
+<span class="font-headline-sm text-headline-sm block mb-base">Mulai Kalkulasi Baru</span>
+<span class="font-body-sm text-body-sm text-surface-container-low block">Bandingkan keinginan vs kebutuhanmu</span>
+</div>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+</button>
+<section>
+<div class="flex justify-between items-end mb-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Riwayat Perhitungan</h3>
+<button class="font-label-bold text-label-bold text-primary hover:opacity-80 transition-opacity">Lihat Semua</button>
+</div>
+<div class="flex flex-col gap-sm">
+
+
+
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 w-full md:max-w-[480px] z-50 rounded-t-xl bg-surface-container-lowest shadow-[0px_-4px_20px_rgba(0,0,0,0.05)] flex justify-around items-center px-4 py-2 pb-safe">
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined">calculate</span>
+<span class="font-label-md text-label-md mt-1">Calculator</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined">history</span>
+<span class="font-label-md text-label-md mt-1">History</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</button>
+</nav>
+</div>
+
+
+
+
+</body></html>
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kalkulator Beli vs Nabung?</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config from Brand Anchors -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-low": "#edf6ea",
+                        "on-secondary-container": "#fefcff",
+                        "on-tertiary-fixed": "#410001",
+                        "tertiary-fixed": "#ffdad5",
+                        "surface-container-high": "#e2ebde",
+                        "on-background": "#161d16",
+                        "on-surface-variant": "#3d4a3d",
+                        "surface-bright": "#f3fcef",
+                        "primary-fixed-dim": "#4ae176",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2a322a",
+                        "background": "#f3fcef",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "secondary": "#0058be",
+                        "on-error": "#ffffff",
+                        "primary": "#006e2f",
+                        "surface-tint": "#006e2f",
+                        "on-surface": "#161d16",
+                        "on-tertiary-container": "#76231b",
+                        "inverse-primary": "#4ae176",
+                        "surface-container-highest": "#dce5d9",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#bccbb9",
+                        "secondary-container": "#2170e4",
+                        "primary-container": "#22c55e",
+                        "outline": "#6d7b6c",
+                        "secondary-fixed": "#d8e2ff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#005321",
+                        "on-primary-container": "#004b1e",
+                        "surface-dim": "#d4ddd0",
+                        "surface": "#f3fcef",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#004395",
+                        "surface-variant": "#dce5d9",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#ebf3e7",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#6bff8f",
+                        "on-secondary-fixed": "#001a42",
+                        "on-primary-fixed": "#002109",
+                        "on-tertiary-fixed-variant": "#7f2a21",
+                        "surface-container": "#e8f0e4",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#ff8b7c",
+                        "tertiary": "#9e4036",
+                        "tertiary-fixed-dim": "#ffb4a9"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "lg": "24px",
+                        "card-gap": "16px",
+                        "sm": "12px",
+                        "md": "16px",
+                        "xs": "8px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "container-margin": "20px"
+                    },
+                    fontFamily: {
+                        "body-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "label-bold": ["Inter"],
+                        "display-sm": ["Plus Jakarta Sans"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Plus Jakarta Sans"]
+                    },
+                    fontSize: {
+                        "body-md": ["16px", { lineHeight: "1.5", fontWeight: "400" }],
+                        "body-sm": ["14px", { lineHeight: "1.5", fontWeight: "400" }],
+                        "display-lg": ["40px", { lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "headline-sm": ["20px", { lineHeight: "1.3", fontWeight: "600" }],
+                        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "label-bold": ["14px", { lineHeight: "1", letterSpacing: "0.05em", fontWeight: "600" }],
+                        "display-sm": ["30px", { lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "label-md": ["12px", { lineHeight: "1", fontWeight: "500" }],
+                        "headline-lg": ["24px", { lineHeight: "1.3", fontWeight: "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Hide scrollbar for clean UI but keep functionality */
+        ::-webkit-scrollbar { display: none; }
+        * { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        /* Custom range slider styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            width: 100%;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: theme('colors.primary');
+            cursor: pointer;
+            margin-top: -8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            transition: transform 0.1s;
+        }
+        input[type=range]::-webkit-slider-thumb:active {
+            transform: scale(1.2);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: theme('colors.surface-variant');
+            border-radius: theme('borderRadius.full');
+        }
+        input[type=range]:focus {
+            outline: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-surface shadow-sm flex items-center justify-between px-container-margin h-16 z-40 md:hidden">
+<button class="text-primary active:scale-95 transition-transform hover:opacity-80 flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-high">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary truncate px-2">Beli vs Nabung?</h1>
+<button class="text-primary active:scale-95 transition-transform hover:opacity-80 flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-high">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">account_circle</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-[1100px] mx-auto px-container-margin py-lg md:py-xl">
+<!-- Desktop Header (Hidden on Mobile) -->
+<div class="hidden md:flex justify-between items-center mb-xl">
+<div>
+<h1 class="font-display-sm text-display-sm text-on-surface mb-xs">Kalkulator Cerdas</h1>
+<p class="font-body-md text-on-surface-variant">Hitung kemampuan finansialmu sebelum memutuskan.</p>
+</div>
+<button class="text-primary active:scale-95 transition-transform hover:opacity-80 flex items-center justify-center w-12 h-12 rounded-full hover:bg-surface-container-high">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 0;">account_circle</span>
+</button>
+</div>
+<form action="#" class="space-y-card-gap md:space-y-xl" id="calculatorForm">
+<div class="md:grid md:grid-cols-2 md:gap-lg">
+<!-- Card 1: Target Barang -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-outline-variant p-md md:p-lg flex flex-col gap-md">
+<div class="flex items-center gap-sm mb-xs">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Target Barang</h2>
+</div>
+<!-- Input Harga Barang -->
+<div class="flex flex-col gap-base">
+<label class="font-label-md text-label-md text-on-surface-variant" for="hargaBarang">Harga Barang</label>
+<div class="relative flex items-center">
+<span class="absolute left-sm font-label-bold text-on-surface-variant">Rp</span>
+<input class="h-[48px] w-full bg-surface rounded-lg border border-outline-variant pl-[40px] pr-sm font-body-md text-on-surface focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all" id="hargaBarang" inputmode="numeric" placeholder="0" type="text"/>
+</div>
+</div>
+<!-- Input Uang yang Dimiliki (Interactive) -->
+<div class="flex flex-col gap-sm mt-sm">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface-variant" for="uangDimiliki">Uang yang Dimiliki Saat Ini</label>
+<span class="font-label-bold text-primary" id="uangDisplay">Rp 0</span>
+</div>
+<div class="relative flex items-center">
+<span class="absolute left-sm font-label-bold text-on-surface-variant">Rp</span>
+<input class="h-[48px] w-full bg-surface rounded-lg border border-outline-variant pl-[40px] pr-sm font-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all mb-sm" id="uangDimiliki" inputmode="numeric" placeholder="0" type="text"/>
+</div>
+<input class="w-full" id="uangSlider" max="100000000" min="0" step="100000" type="range" value="0"/>
+<div class="flex justify-between font-label-md text-label-md text-outline mt-1">
+<span>Rp 0</span>
+<span>Rp 100 Jt+</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Cashflow -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-outline-variant p-md md:p-lg flex flex-col gap-md mt-card-gap md:mt-0">
+<div class="flex items-center gap-sm mb-xs">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Arus Kas Bulanan</h2>
+</div>
+<!-- Input Pendapatan -->
+<div class="flex flex-col gap-base">
+<label class="font-label-md text-label-md text-on-surface-variant" for="pendapatan">Total Pendapatan Bulanan</label>
+<div class="relative flex items-center">
+<span class="absolute left-sm material-symbols-outlined text-outline text-[20px]">payments</span>
+<input class="h-[48px] w-full bg-surface rounded-lg border border-outline-variant pl-[40px] pr-sm font-body-md text-on-surface focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all" id="pendapatan" inputmode="numeric" placeholder="Contoh: 5.000.000" type="text"/>
+</div>
+</div>
+<!-- Input Pengeluaran -->
+<div class="flex flex-col gap-base mt-sm">
+<label class="font-label-md text-label-md text-on-surface-variant" for="pengeluaran">Total Pengeluaran Rutin</label>
+<div class="relative flex items-center">
+<span class="absolute left-sm material-symbols-outlined text-outline text-[20px]">receipt_long</span>
+<input class="h-[48px] w-full bg-surface rounded-lg border border-outline-variant pl-[40px] pr-sm font-body-md text-on-surface focus:outline-none focus:border-tertiary focus:ring-2 focus:ring-tertiary/20 transition-all" id="pengeluaran" inputmode="numeric" placeholder="Contoh: 3.500.000" type="text"/>
+</div>
+<p class="font-body-sm text-body-sm text-outline mt-1">Termasuk cicilan, makan, transport, dll.</p>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-sm md:pt-md flex justify-end">
+<button class="bg-primary text-on-primary rounded-full py-sm px-xl font-label-bold w-full md:w-auto active:scale-95 transition-all hover:opacity-90 shadow-md flex items-center justify-center gap-xs" type="button">
+                    Hitung Sekarang
+                    <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</form>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 pb-safe bg-surface-container-lowest dark:bg-inverse-surface shadow-[0px_-4px_20px_rgba(0,0,0,0.05)] rounded-t-xl md:hidden">
+<!-- Inactive: Home -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors rounded-lg active:scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</a>
+<!-- Active: Calculator -->
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-primary-fixed rounded-full px-4 py-1 active:scale-90 transition-transform shadow-sm" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calculate</span>
+<span class="font-label-md text-label-md mt-1">Calculator</span>
+</a>
+<!-- Inactive: History -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors rounded-lg active:scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">history</span>
+<span class="font-label-md text-label-md mt-1">History</span>
+</a>
+<!-- Inactive: Profile -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors rounded-lg active:scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</a>
+</nav>
+<script>
+        // Simple formatting script for demonstration
+        const formatRupiah = (number) => {
+            return new Intl.NumberFormat('id-ID', { maximumFractionDigits: 0 }).format(number);
+        };
+
+        const inputs = document.querySelectorAll('input[type="text"]');
+        inputs.forEach(input => {
+            input.addEventListener('input', function(e) {
+                let value = this.value.replace(/[^0-9]/g, '');
+                if(value) {
+                    this.value = formatRupiah(value);
+                } else {
+                    this.value = '';
+                }
+            });
+        });
+
+        // Sync Slider and Input for Uang Dimiliki
+        const uangInput = document.getElementById('uangDimiliki');
+        const uangSlider = document.getElementById('uangSlider');
+        const uangDisplay = document.getElementById('uangDisplay');
+
+        uangSlider.addEventListener('input', function() {
+            uangInput.value = formatRupiah(this.value);
+            uangDisplay.textContent = 'Rp ' + formatRupiah(this.value);
+        });
+
+        uangInput.addEventListener('input', function() {
+            let numVal = parseInt(this.value.replace(/[^0-9]/g, '')) || 0;
+            uangSlider.value = numVal > 100000000 ? 100000000 : numVal;
+            uangDisplay.textContent = 'Rp ' + formatRupiah(numVal);
+        });
+    </script>
+</body></html>
